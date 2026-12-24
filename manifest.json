@@ -1,0 +1,8 @@
+{
+	"$schema": "https://doglog.dev/schemas/extension.json",
+	"id": "willtoth.hoot",
+	"name": "CTRE HOOT logs",
+	"version": "1.0.0",
+	"studioVersion": "2026.7.0",
+	"logParsers": [{ "id": "hoot", "name": "Phoenix 6 HOOT", "extensions": [".hoot"], "entrypoint": "hoot.js" }]
+}
